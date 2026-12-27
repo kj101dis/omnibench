@@ -1,0 +1,59 @@
+qty,value,footprint,part number,refs,Supplier,LCSC Part #,DigiKey Part #,Link
+1,Piezo 4 kHz,Buzzer_12x9.5RM7.6,PKM13EPYH4000-A0 or any 12 mm passive piezo,BZ1,LCSC,C162678,,https://www.lcsc.com/product-detail/C162678.html
+1,10u 50V,C_1206_3216Metric,,C1,LCSC,C13585,,https://www.lcsc.com/product-detail/C13585.html
+1,470u 50V,CP_Radial_D10.0mm_P5.00mm,,C11,LCSC,C88733,,https://www.lcsc.com/product-detail/C88733.html
+1,1u 100V,C_1206_3216Metric,,C16,LCSC,C13832,,https://www.lcsc.com/product-detail/C13832.html
+1,22u,C_1206_3216Metric,,C2,LCSC,C12891,,https://www.lcsc.com/product-detail/C12891.html
+13,100n,C_0805_2012Metric,,C10 C12 C14 C15 C19 C20 C21 C3 C30 C31 C32 C5 C50,LCSC,C49678,,https://www.lcsc.com/product-detail/C49678.html
+2,10u,C_1206_3216Metric,,C17 C4,LCSC,C13585,,https://www.lcsc.com/product-detail/C13585.html
+4,1u,C_0805_2012Metric,,C18 C40 C41 C6,LCSC,C28323,,https://www.lcsc.com/product-detail/C28323.html
+1,SMBJ28A,D_SMB,SMBJ28A,D1,LCSC,C178227,,https://www.lcsc.com/product-detail/C178227.html
+1,12V,D_SOD-123,MMSZ5242B,D10,LCSC,C668978,,https://www.lcsc.com/product-detail/C668978.html
+1,SMAJ36A,D_SMA,SMAJ36A,D11,LCSC,C148232,,https://www.lcsc.com/product-detail/C148232.html
+3,SS34,D_SMA,SS34,D2 D3 D4,LCSC,C8678,,https://www.lcsc.com/product-detail/C8678.html
+1,1N4148W,D_SOD-123,,D31,LCSC,C81598,,https://www.lcsc.com/product-detail/C81598.html
+1,BAV99,SOT-23,,D32,LCSC,C2500,,https://www.lcsc.com/product-detail/C2500.html
+1,BAT54S,SOT-23,BAT54S,D40,LCSC,C916425,,https://www.lcsc.com/product-detail/C916425.html
+1,GREEN,LED_0805_2012Metric,,D5,LCSC,C2297,,https://www.lcsc.com/product-detail/C2297.html
+1,0.5A,Fuse_1206_3216Metric,1206 0.5 A fast,F1,LCSC,C206953,,https://www.lcsc.com/product-detail/C206953.html
+1,PE,MountingHole_3.2mm_M3_Pad_Via,,H1,,,,
+3,M3,MountingHole_3.2mm_M3,,H2 H3 H4,,,,
+1,SPINE_IN,JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical,B8B-XH-A,J1,LCSC,C157972,,https://www.lcsc.com/product-detail/C157972.html
+1,BUCK_OUT,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,J10,LCSC,C5183989,,https://www.lcsc.com/product-detail/C5183989.html
+1,OUTPUT,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,J11,LCSC,C5183989,,https://www.lcsc.com/product-detail/C5183989.html
+1,BUCK_FB,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,J12,LCSC,C158012,,https://www.lcsc.com/product-detail/C158012.html
+1,VIN (floating),"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,J14,LCSC,C5183989,,https://www.lcsc.com/product-detail/C5183989.html
+1,SPINE_OUT,JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical,B8B-XH-A,J2,LCSC,C157972,,https://www.lcsc.com/product-detail/C157972.html
+1,24V_IN,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","MKDS 1,5/2-5,08",J3,LCSC,C5183989,,https://www.lcsc.com/product-detail/C5183989.html
+1,USB-C,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,GCT USB4105-GF-A,J4,DigiKey,,2073-USB4105-GF-ACT-ND,https://www.digikey.com/en/products/detail/gct/USB4105-GF-A/11198441
+1,OLED GND/VCC/SCL/SDA,PinHeader_1x04_P2.54mm_Vertical,,J5,,,,
+1,ENC A/B/SW/+/GND,PinHeader_1x05_P2.54mm_Vertical,,J6,,,,
+1,ILK_LOCAL,PinHeader_1x02_P2.54mm_Vertical,,JP1,,,,
+1,CAN_TERM,PinHeader_1x02_P2.54mm_Vertical,,JP2,,,,
+1,AOD4184A,TO-252-2,AOD4184A (40 V N-FET),Q10,LCSC,C99124,,https://www.lcsc.com/product-detail/C99124.html
+1,AO3400A,SOT-23,AO3400A,Q11,LCSC,C20917,,https://www.lcsc.com/product-detail/C20917.html
+1,120,R_0805_2012Metric,,R1,LCSC,C17437,,https://www.lcsc.com/product-detail/C17437.html
+1,10m 3W,R_2512_6332Metric,2512 10 mOhm 1%,R13,LCSC,C2903468,,https://www.lcsc.com/product-detail/C2903468.html
+1,330,R_0805_2012Metric,,R18,LCSC,C17630,,https://www.lcsc.com/product-detail/C17630.html
+5,1k,R_0805_2012Metric,,R2 R30 R32 R36 R5,LCSC,C17513,,https://www.lcsc.com/product-detail/C17513.html
+1,22k,R_0805_2012Metric,,R20,LCSC,C17560,,https://www.lcsc.com/product-detail/C17560.html
+5,10k,R_0805_2012Metric,,R10 R3 R34 R4 R51,LCSC,C17414,,https://www.lcsc.com/product-detail/C17414.html
+1,47k,R_0805_2012Metric,,R31,LCSC,C17713,,https://www.lcsc.com/product-detail/C17713.html
+1,100,R_0805_2012Metric,,R33,LCSC,C17408,,https://www.lcsc.com/product-detail/C17408.html
+2,10,R_2512_6332Metric,,R37 R38,LCSC,C844885,,https://www.lcsc.com/product-detail/C844885.html
+3,100k,R_0805_2012Metric,,R12 R40 R50,LCSC,C149504,,https://www.lcsc.com/product-detail/C149504.html
+2,5k1,R_0805_2012Metric,,R6 R7,LCSC,C27834,,https://www.lcsc.com/product-detail/C27834.html
+5,4k7,R_0805_2012Metric,,R16 R17 R35 R8 R9,LCSC,C17673,,https://www.lcsc.com/product-detail/C17673.html
+1,RESET,SW_Push_1P1T_NO_CK_KMR2,,SW1,DigiKey,,108-KMR221GLFSCT-ND,https://www.digikey.com/en/products/detail/c-k/KMR221GLFS/550472
+1,BOOT,SW_Push_1P1T_NO_CK_KMR2,,SW2,DigiKey,,108-KMR221GLFSCT-ND,https://www.digikey.com/en/products/detail/c-k/KMR221GLFS/550472
+1,TSR 1-2433,Converter_DCDC_TRACO_TSR-1_THT,TRACO TSR 1-2433,U1,DigiKey,,1951-TSR1-2433E-ND,https://www.digikey.com/en/products/detail/traco-power/TSR-1-2433E/12171286
+1,74LVC1G08,SOT-23-5,SN74LVC1G08DBVR,U10,LCSC,C7666,,https://www.lcsc.com/product-detail/C7666.html
+1,INA226,VSSOP-10_3x3mm_P0.5mm,INA226AIDGSR,U11,LCSC,C49851,,https://www.lcsc.com/product-detail/C49851.html
+1,ISO1540,SOIC-8_3.9x4.9mm_P1.27mm,ISO1540DR,U12,LCSC,C179739,,https://www.lcsc.com/product-detail/C179739.html
+1,PC817,DIP-4_W7.62mm,"PC817C (THT, 5 kV)",U13,LCSC,C96006,,https://www.lcsc.com/product-detail/C96006.html
+1,R-78HB5.0-0.5,Converter_DCDC_RECOM_R-78B-2.0_THT,RECOM R-78HB5.0-0.5 (9-72 V in),U14,DigiKey,,945-1061-ND,https://www.digikey.com/en/products/detail/recom-power/R-78HB5-0-0-5/2256241
+1,AP2112K-3.3,SOT-23-5,AP2112K-3.3TRG1,U15,DigiKey,,AP2112K-3.3TRG1DICT-ND,https://www.digikey.com/en/products/detail/diodes-incorporated/AP2112K-3-3TRG1/4470746
+1,SN65HVD230,SOIC-8_3.9x4.9mm_P1.27mm,SN65HVD230DR,U2,LCSC,C12084,,https://www.lcsc.com/product-detail/C12084.html
+2,MCP4725,SOT-23-6,MCP4725A0T-E/CH,U20 U21,LCSC,C144198,,https://www.lcsc.com/product-detail/C144198.html
+1,ESP32-S3-WROOM-1-N8,ESP32-S3-WROOM-1,ESP32-S3-WROOM-1-N8,U3,LCSC,C2913198,,https://www.lcsc.com/product-detail/C2913198.html
+1,LM358,SOIC-8_3.9x4.9mm_P1.27mm,LM358DR,U30,LCSC,C5423,,https://www.lcsc.com/product-detail/C5423.html
