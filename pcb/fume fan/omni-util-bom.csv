@@ -1,0 +1,44 @@
+qty,value,footprint,part number,refs,Supplier,LCSC Part #,DigiKey Part #,Link
+1,Piezo 4 kHz,Buzzer_12x9.5RM7.6,PKM13EPYH4000-A0 or any 12 mm passive piezo,BZ1,LCSC,C162678,,https://www.lcsc.com/product-detail/C162678.html
+1,10u 50V,C_1206_3216Metric,,C1,LCSC,C13585,,https://www.lcsc.com/product-detail/C13585.html
+1,22u,C_1206_3216Metric,,C2,LCSC,C12891,,https://www.lcsc.com/product-detail/C12891.html
+6,100n,C_0805_2012Metric,,C3 C5 C52 C54 C60 C70,LCSC,C49678,,https://www.lcsc.com/product-detail/C49678.html
+1,470u 35V,CP_Radial_D10.0mm_P5.00mm,,C32,LCSC,C88732,,https://www.lcsc.com/product-detail/C88732.html
+1,10u,C_1206_3216Metric,,C4,LCSC,C13585,,https://www.lcsc.com/product-detail/C13585.html
+1,1u,C_0805_2012Metric,,C6,LCSC,C28323,,https://www.lcsc.com/product-detail/C28323.html
+1,1n,C_0805_2012Metric,,C61,LCSC,C46653,,https://www.lcsc.com/product-detail/C46653.html
+1,SMBJ28A,D_SMB,SMBJ28A,D1,LCSC,C178227,,https://www.lcsc.com/product-detail/C178227.html
+7,SS34,D_SMA,SS34,D10 D2 D20 D3 D30 D4 D40,LCSC,C8678,,https://www.lcsc.com/product-detail/C8678.html
+1,GREEN,LED_0805_2012Metric,,D5,LCSC,C2297,,https://www.lcsc.com/product-detail/C2297.html
+1,PE,MountingHole_3.2mm_M3_Pad_Via,,H1,,,,
+3,M3,MountingHole_3.2mm_M3,,H2 H3 H4,,,,
+1,SPINE_IN,JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical,B8B-XH-A,J1,LCSC,C157972,,https://www.lcsc.com/product-detail/C157972.html
+1,LOAD1,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","MKDS 1,5/2-5,08",J10,LCSC,C5183989,,https://www.lcsc.com/product-detail/C5183989.html
+1,SPINE_OUT,JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical,B8B-XH-A,J2,LCSC,C157972,,https://www.lcsc.com/product-detail/C157972.html
+1,LOAD2,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","MKDS 1,5/2-5,08",J20,LCSC,C5183989,,https://www.lcsc.com/product-detail/C5183989.html
+1,24V_IN,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","MKDS 1,5/2-5,08",J3,LCSC,C5183989,,https://www.lcsc.com/product-detail/C5183989.html
+1,LOAD3,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","MKDS 1,5/2-5,08",J30,LCSC,C5183989,,https://www.lcsc.com/product-detail/C5183989.html
+1,USB-C,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,GCT USB4105-GF-A,J4,DigiKey,,2073-USB4105-GF-ACT-ND,https://www.digikey.com/en/products/detail/gct/USB4105-GF-A/11198441
+1,LOAD4,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","MKDS 1,5/2-5,08",J40,LCSC,C5183989,,https://www.lcsc.com/product-detail/C5183989.html
+1,OLED GND/VCC/SCL/SDA,PinHeader_1x04_P2.54mm_Vertical,,J5,,,,
+1,SENSOR1,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,,J52,LCSC,C144394,,https://www.lcsc.com/product-detail/C144394.html
+1,SENSOR2,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,,J54,LCSC,C144394,,https://www.lcsc.com/product-detail/C144394.html
+1,ENC A/B/SW/+/GND,PinHeader_1x05_P2.54mm_Vertical,,J6,,,,
+1,FOOTSW,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,J60,LCSC,C158012,,https://www.lcsc.com/product-detail/C158012.html
+1,TACH,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,J61,LCSC,C158012,,https://www.lcsc.com/product-detail/C158012.html
+1,ILK_LOCAL,PinHeader_1x02_P2.54mm_Vertical,,JP1,,,,
+1,CAN_TERM,PinHeader_1x02_P2.54mm_Vertical,,JP2,,,,
+4,AO3400A,SOT-23,AO3400A,Q10 Q20 Q30 Q40,LCSC,C20917,,https://www.lcsc.com/product-detail/C20917.html
+1,120,R_0805_2012Metric,,R1,LCSC,C17437,,https://www.lcsc.com/product-detail/C17437.html
+5,100k,R_0805_2012Metric,,R11 R21 R31 R41 R70,LCSC,C149504,,https://www.lcsc.com/product-detail/C149504.html
+2,1k,R_0805_2012Metric,,R2 R5,LCSC,C17513,,https://www.lcsc.com/product-detail/C17513.html
+7,10k,R_0805_2012Metric,,R3 R4 R52 R54 R60 R61 R71,LCSC,C17414,,https://www.lcsc.com/product-detail/C17414.html
+5,100,R_0805_2012Metric,,R10 R20 R30 R33 R40,LCSC,C17408,,https://www.lcsc.com/product-detail/C17408.html
+2,20k,R_0805_2012Metric,,R53 R55,LCSC,C4328,,https://www.lcsc.com/product-detail/C4328.html
+2,5k1,R_0805_2012Metric,,R6 R7,LCSC,C27834,,https://www.lcsc.com/product-detail/C27834.html
+2,4k7,R_0805_2012Metric,,R8 R9,LCSC,C17673,,https://www.lcsc.com/product-detail/C17673.html
+1,RESET,SW_Push_1P1T_NO_CK_KMR2,,SW1,DigiKey,,108-KMR221GLFSCT-ND,https://www.digikey.com/en/products/detail/c-k/KMR221GLFS/550472
+1,BOOT,SW_Push_1P1T_NO_CK_KMR2,,SW2,DigiKey,,108-KMR221GLFSCT-ND,https://www.digikey.com/en/products/detail/c-k/KMR221GLFS/550472
+1,TSR 1-2433,Converter_DCDC_TRACO_TSR-1_THT,TRACO TSR 1-2433,U1,DigiKey,,1951-TSR1-2433E-ND,https://www.digikey.com/en/products/detail/traco-power/TSR-1-2433E/12171286
+1,SN65HVD230,SOIC-8_3.9x4.9mm_P1.27mm,SN65HVD230DR,U2,LCSC,C12084,,https://www.lcsc.com/product-detail/C12084.html
+1,ESP32-S3-WROOM-1-N8,ESP32-S3-WROOM-1,ESP32-S3-WROOM-1-N8,U3,LCSC,C2913198,,https://www.lcsc.com/product-detail/C2913198.html
