@@ -1,0 +1,25 @@
+qty,value,footprint,part number,refs,Supplier,LCSC Part #,DigiKey Part #,Link
+1,470u 10V,CP_Radial_D10.0mm_P5.00mm,,C1,LCSC,C432359,,https://www.lcsc.com/product-detail/C432359.html
+2,22p,C_0805_2012Metric,,C2 C3,LCSC,C1804,,https://www.lcsc.com/product-detail/C1804.html
+2,100n,C_0805_2012Metric,,C4 C5,LCSC,C49678,,https://www.lcsc.com/product-detail/C49678.html
+2,10n,C_0805_2012Metric,,C6 C7,LCSC,C1710,,https://www.lcsc.com/product-detail/C1710.html
+1,PE,MountingHole_3.2mm_M3_Pad_Via,,H1,,,,
+4,M2.5,MountingHole_2.7mm_M2.5,,H2 H3 H4 H5,,,,
+2,M3,MountingHole_3.2mm_M3,,H6 H7,,,,
+1,SPINE_IN,JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical,,J1,LCSC,C157972,,https://www.lcsc.com/product-detail/C157972.html
+1,SPINE_OUT,JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical,,J2,LCSC,C157972,,https://www.lcsc.com/product-detail/C157972.html
+1,PI_ZERO_2W,PinSocket_2x20_P2.54mm_Vertical,,J3,LCSC,C2977589,,https://www.lcsc.com/product-detail/C2977589.html
+1,BUZZER,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,J4,LCSC,C158012,,https://www.lcsc.com/product-detail/C158012.html
+1,KNOB A/B/SW/+/GND,PinHeader_1x05_P2.54mm_Vertical,,J5,,,,
+1,CAN_TERM,PinHeader_1x02_P2.54mm_Vertical,,JP1,,,,
+2,AO3400A,SOT-23,,Q1 Q2,LCSC,C20917,,https://www.lcsc.com/product-detail/C20917.html
+3,10k,R_0805_2012Metric,,R1 R2 R6,LCSC,C17414,,https://www.lcsc.com/product-detail/C17414.html
+1,120,R_0805_2012Metric,,R3,LCSC,C17437,,https://www.lcsc.com/product-detail/C17437.html
+1,330,R_0805_2012Metric,,R4,LCSC,C17630,,https://www.lcsc.com/product-detail/C17630.html
+3,100k,R_0805_2012Metric,,R10 R5 R9,LCSC,C149504,,https://www.lcsc.com/product-detail/C149504.html
+1,20k,R_0805_2012Metric,,R7,LCSC,C4328,,https://www.lcsc.com/product-detail/C4328.html
+1,4k7,R_0805_2012Metric,,R8,LCSC,C17673,,https://www.lcsc.com/product-detail/C17673.html
+1,MCP2515,SOIC-18W_7.5x11.6mm_P1.27mm,MCP2515-I/SO,U1,LCSC,C12368,,https://www.lcsc.com/product-detail/C12368.html
+1,SN65HVD230,SOIC-8_3.9x4.9mm_P1.27mm,,U2,LCSC,C12084,,https://www.lcsc.com/product-detail/C12084.html
+1,ASSR-1218,SOP-4_3.8x4.1mm_P2.54mm,"ASSR-1218 (60 V, 0.2 A photoMOS)",U3,LCSC,C1525239,,https://www.lcsc.com/product-detail/C1525239.html
+1,8MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,,Y1,LCSC,C2682774,,https://www.lcsc.com/product-detail/C2682774.html
